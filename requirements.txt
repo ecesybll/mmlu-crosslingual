@@ -1,0 +1,10 @@
+datasets 
+openai 
+pandas 
+scipy 
+matplotlib 
+seaborn 
+numpy 
+tqdm 
+statsmodels 
+python-dotenv 
