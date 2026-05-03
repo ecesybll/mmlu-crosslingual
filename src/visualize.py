@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 import numpy as np
-from statistics import bootstrap_ci
+from src.statistics import bootstrap_ci
 
 # Renk paleti
 COLORS = {"zero_shot": "#4C72B0", "few_shot": "#DD8452", "cot": "#55A868"}

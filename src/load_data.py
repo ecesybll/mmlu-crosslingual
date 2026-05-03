@@ -4,9 +4,9 @@ import pandas as pd
 # MMLU kategorileri
 SUBJECTS = [
     "high_school_mathematics", "high_school_physics",
-    "high_school_chemistry", "abstract_algebra",        # STEM
-    "philosophy", "world_history", "high_school_history", # Humanities
-    "sociology", "psychology", "political_science"        # Social Sciences
+    "high_school_chemistry", "abstract_algebra",
+    "philosophy", "high_school_world_history", "high_school_us_history",
+    "sociology", "high_school_psychology", "high_school_government_and_politics"
 ]
 
 def load_english_mmlu(subject, split="test"):
